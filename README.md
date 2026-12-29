@@ -14,3 +14,10 @@ where the required packages should be installed. After switching to the new envi
 `pip install -r requirements.txt`
 
 The file that contains the code to decode the waveform is “export_images_from_waveforms.py”. The decoding can be started by simply executing the file in Python. (check that the parameters are set as you wish).
+
+## File example
+
+Data that can be used to test the code can be downloaded at the following links:
+https://www.dropbox.com/scl/fi/41sw9dmg377ootei3po71/20221027_12.35.46.254524_ch1Wave.tdms?rlkey=eskt37uwb5xy3m1if8eyrpzwu&st=pvtl2nox&dl=0
+https://www.dropbox.com/scl/fi/seqnfnafc0h1s6njxw3g5/20221027_12.35.46.254524_ch1Wave.tdms_index?rlkey=mg9t5gu7lclwflzj97w8l6hs6&st=xzmjxa1c&dl=0
+(both of the files should be downloaded).
